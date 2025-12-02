@@ -6,7 +6,7 @@ An LSTM-based early warning system that predicts cardiac arrest 30 minutes in ad
 ![ML](https://img.shields.io/badge/ML-LSTM%20%7C%20CNN-green)
 ![Healthcare](https://img.shields.io/badge/Domain-Healthcare%20AI-red)
 
-## 🎯 Problem Statement
+## Problem Statement
 
 ### Clinical Challenge
 **ICU teams often get only 0-5 minutes notice before cardiac arrest.** This critical time constraint severely limits intervention options and patient outcomes.
@@ -32,7 +32,7 @@ Built an **LSTM-based early warning system** that:
 4. **Lead Time:** Average warning time before event
 5. **AUROC:** Area under ROC curve
 
-## 🏗️ Technical Architecture
+## Technical Architecture
 
 ### Data Pipeline
 ```
@@ -52,51 +52,35 @@ Vital Signs → Feature Extraction → LSTM Model → Risk Score → Alert Syste
 - **Attention mechanism:** Interpretable feature importance
 - **Risk scoring:** Calibrated probability outputs
 
-## 🔬 Methodology
+## Methodology
 
-### Step 1: Problem Framing ✅
+### Step 1: Problem Framing
 - Defined 30-minute prediction window
 - Established clinical KPIs
 - Set precision/recall targets
 
-### Step 2: Data Setup ✅
+### Step 2: Data Setup
 - Simulated ICU vital signs (1000 patients)
 - Realistic cardiac arrest scenarios
 - Normal vs. pre-arrest patterns
 
-### Step 3: ML Pipeline ✅
+### Step 3: ML Pipeline 
 - Biosignal preprocessing
 - HRV and ECG feature extraction
 - LSTM/CNN hybrid model
 - Early-warning scoring system
 
-### Step 4: Evaluation ✅
+### Step 4: Evaluation 
 - Time-series visualizations
 - Precision@30min analysis
 - ROC curves
 - Feature importance
 
-### Step 5: Deployment ✅
+### Step 5: Deployment 
 - Streamlit monitoring dashboard
 - Real-time alert system
 - Clinical case studies
 
-## 👨‍💻 Author
 
-**Renganayaki Venkatakrishnan**
-- Healthcare AI | Medical ML | Biosignal Analysis
-- [LinkedIn](https://www.linkedin.com/in/renganayaki-venkatakrishnan-349a61186/)
-- [GitHub](https://github.com/rengavk)
-- [Portfolio](https://rengavk.github.io/)
 
-## ⚠️ Clinical Disclaimer
-
-This system is for research and demonstration purposes only. It is NOT approved for clinical use. Any real-world deployment requires:
-- FDA/regulatory approval
-- Clinical validation studies
-- Integration with existing hospital systems
-- Professional medical oversight
-
-## 📄 License
-
-MIT License
+** This system is for research and demonstration purposes only. 
